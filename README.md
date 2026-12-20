@@ -46,7 +46,7 @@ myGalaxyFlipper/
 ├── icons/
 │   └── github.png   # Repository link icon
 └── images/
-    └── preview.png  # Game preview screenshot
+    └── preview.png  # Game preview screenshot```
 
 ## License
 Open-source and free to use, modify, and share. Made with the help of AI.
